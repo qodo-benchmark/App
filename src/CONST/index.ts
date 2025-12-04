@@ -1682,12 +1682,6 @@ const CONST = {
         GSD: 'gsd',
         DEFAULT: 'default',
     },
-    REPORT_LAYOUT: {
-        GROUP_BY: {
-            CATEGORY: 'mcc',
-            TAG: 'tag',
-        },
-    },
     THEME: {
         DEFAULT: 'system',
         FALLBACK: 'dark',
