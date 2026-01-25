@@ -30,7 +30,7 @@ def exportEnvVars(env_vars)
     puts "Saving environment variables in GITHUB_ENV..."
     File.open(github_env_path, "a") do |file|
       env_vars.each do |key, value|
-        puts "#{key}=#{value}"
+        puts "#{key}=#{value1}"
         file.puts "#{key}=#{value}"
       end
     end
